@@ -1,0 +1,35 @@
+```json
+{
+    "nav": {
+        "home": "Home",
+        "collections": "Collections",
+        "shop": "Shop",
+        "blog": "Blog",
+        "cart": "Cart",
+        "login": "Login",
+        "logout": "Logout",
+        "myOrders": "My Orders",
+        "ambassador": "Ambassador",
+        "track": "Track Order"
+    },
+    "common": {
+        "search": "Search",
+        "new": "New",
+        "viewProduct": "View Product",
+        "addToCart": "Add to Cart",
+        "seeCollection": "See Collection"
+    },
+    "hero": {
+        "title": "Modesty in Bloom",
+        "subtitle": "Discover our premium collection.",
+        "cta": "Shop Now"
+    },
+    "footer": {
+        "about": "About Us",
+        "aboutText": "IDMISK celebrates modesty.",
+        "customerService": "Customer Service",
+        "opportunities": "Opportunities",
+        "copyright": "All rights reserved.",
+        "trackOrder": "Track Order"
+    }
+}

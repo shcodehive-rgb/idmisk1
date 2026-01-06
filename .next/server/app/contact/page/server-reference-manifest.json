@@ -1,0 +1,20 @@
+{
+  "node": {
+    "60021a141598e6e76d5378da8cbf3ee139b9b586bd": {
+      "workers": {
+        "app/contact/page": {
+          "moduleId": 18708,
+          "async": false,
+          "exportedName": "submitContactForm",
+          "filename": "src/app/contact/actions.ts"
+        }
+      },
+      "layer": {
+        "app/contact/page": "action-browser"
+      },
+      "exportedName": "submitContactForm",
+      "filename": "src/app/contact/actions.ts"
+    }
+  },
+  "edge": {}
+}

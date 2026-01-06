@@ -1,0 +1,35 @@
+```json
+{
+    "nav": {
+        "home": "Accueil",
+        "collections": "Collections",
+        "shop": "Boutique",
+        "blog": "Blog",
+        "cart": "Mon Panier",
+        "login": "Connexion",
+        "logout": "Déconnexion",
+        "myOrders": "Mes Commandes",
+        "ambassador": "Ambassadrice",
+        "track": "Suivre ma commande"
+    },
+    "common": {
+        "search": "Recherche",
+        "new": "Nouveau",
+        "viewProduct": "Voir le produit",
+        "addToCart": "Ajouter au Panier",
+        "seeCollection": "Voir toute la collection"
+    },
+    "hero": {
+        "title": "L'Élégance de la Modestie",
+        "subtitle": "Découvrez notre collection premium.",
+        "cta": "Découvrir la Collection"
+    },
+    "footer": {
+        "about": "À Propos",
+        "aboutText": "IDMISK célèbre la beauté de la modestie.",
+        "customerService": "Service Client",
+        "opportunities": "Opportunités",
+        "copyright": "Tous droits réservés.",
+        "trackOrder": "Suivre ma commande"
+    }
+}

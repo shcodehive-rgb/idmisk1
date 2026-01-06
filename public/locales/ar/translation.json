@@ -1,0 +1,35 @@
+```json
+{
+    "nav": {
+        "home": "الرئيسية",
+        "collections": "المجموعات",
+        "shop": "المتجر",
+        "blog": "المدونة",
+        "cart": "السلة",
+        "login": "دخول",
+        "logout": "خروج",
+        "myOrders": "طلباتي",
+        "ambassador": "سفيرة",
+        "track": "تتبع الطلب"
+    },
+    "common": {
+        "search": "بحث",
+        "new": "جديد",
+        "viewProduct": "عرض المنتج",
+        "addToCart": "أضف إلى السلة",
+        "seeCollection": "عرض المجموعة"
+    },
+    "hero": {
+        "title": "أناقة الحجاب",
+        "subtitle": "اكتشفي مجموعتنا الجديدة.",
+        "cta": "تسوقي الآن"
+    },
+    "footer": {
+        "about": "من نحن",
+        "aboutText": "إيدميسك تحتفي بجمال الحشمة.",
+        "customerService": "خدمة العملاء",
+        "opportunities": "فرص",
+        "copyright": "جميع الحقوق محفوظة.",
+        "trackOrder": "تتبع الطلب"
+    }
+}

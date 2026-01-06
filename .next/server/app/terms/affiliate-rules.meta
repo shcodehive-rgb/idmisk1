@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/terms/layout,_N_T_/terms/affiliate-rules/layout,_N_T_/terms/affiliate-rules/page,_N_T_/terms/affiliate-rules"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/terms/affiliate-rules/__PAGE__",
+    "/terms/affiliate-rules",
+    "/terms",
+    "/_index",
+    "/_head"
+  ]
+}

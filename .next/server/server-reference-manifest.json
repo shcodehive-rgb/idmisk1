@@ -1,0 +1,36 @@
+{
+  "node": {
+    "60021a141598e6e76d5378da8cbf3ee139b9b586bd": {
+      "workers": {
+        "app/contact/page": {
+          "moduleId": 18708,
+          "async": false,
+          "exportedName": "submitContactForm",
+          "filename": "src/app/contact/actions.ts"
+        }
+      },
+      "layer": {
+        "app/contact/page": "action-browser"
+      },
+      "filename": "src/app/contact/actions.ts",
+      "exportedName": "submitContactForm"
+    },
+    "0031f579001180bd4ceef9237c065945f02983fc21": {
+      "workers": {
+        "app/login/page": {
+          "moduleId": 22542,
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "src/app/login/page.tsx"
+        }
+      },
+      "layer": {
+        "app/login/page": "rsc"
+      },
+      "filename": "src/app/login/page.tsx",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "DdcND5xhIuI0yBbiNwQlC1x4jFjyXkKKMYb/w4Qqw2Q="
+}

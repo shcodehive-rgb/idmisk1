@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/guide-tailles/layout,_N_T_/guide-tailles/page,_N_T_/guide-tailles"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/guide-tailles/__PAGE__",
+    "/guide-tailles",
+    "/_index",
+    "/_head"
+  ]
+}

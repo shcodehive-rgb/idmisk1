@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/qui-sommes-nous/layout,_N_T_/qui-sommes-nous/page,_N_T_/qui-sommes-nous"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/qui-sommes-nous/__PAGE__",
+    "/qui-sommes-nous",
+    "/_index",
+    "/_head"
+  ]
+}
